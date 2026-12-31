@@ -2,6 +2,8 @@
 
 Iz česa je sistem sestavljen in kdo koga kliče. Številke kažejo pot ene zahteve, črtkane puščice pa uvoz podatkov, ki teče ločeno.
 
+Diagram prikazuje ciljno arhitekturo, storitve so še v pripravi.
+
 ```mermaid
 flowchart LR
     uporabnik["<b>Uporabnik</b>"]

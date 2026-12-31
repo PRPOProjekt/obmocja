@@ -3,6 +3,8 @@
 Shrani lik, ki ga uporabnik nariše na zemljevidu, poišče naslove v njem in si zapomni uporabnikov izbor.
  
 Del projekta **Naslovi z zemljevida v Google Sheets** pri predmetu PRPO 2026/27.
+
+> **Stanje (31. 12. 2026):** storitev je v pripravi, kode še ni. API, pravila in zgradba spodaj opisujejo načrtovano delovanje.
  
 ## Storitve in lastništvo
  
