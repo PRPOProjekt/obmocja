@@ -22,6 +22,11 @@ Aplikacija ima 4 mikrostoritve:
 
 Storitve se pogovarjajo samo prek HTTP po pogodbah OpenAPI in dostopajo samo do svoje baze.
 
+## Alternative
+
+- **Ena aplikacija z moduli:** lažji zagon in brez omrežnih klicev med deli, vendar ne izpolni zahteve predmeta po mikrostoritvah.
+- **`naslovi` in `prikljucki` kot ena storitev:** `obmocja` bi imela en klic manj, vendar gre za dva registra z ločenim uvozom in različnimi pravili, ki se spreminjata neodvisno.
+
 ## Posledice
 
 - (+) Vsak član naredi dve mikrostoritvi, zato lahko delava ločeno.
